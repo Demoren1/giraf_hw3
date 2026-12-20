@@ -1,0 +1,15 @@
+{
+  "name": "attention8",
+  "device": "mps",
+  "trainable_params": 2757120,
+  "train_minutes": 4.22293427221642,
+  "peak_memory_gb": 10.170183936,
+  "examples": 256,
+  "steps": 32,
+  "lr": 0.0002,
+  "rank": 8,
+  "alpha": 16,
+  "variant": "attention8",
+  "micro_batch": 2,
+  "nf4_layers": 0
+}

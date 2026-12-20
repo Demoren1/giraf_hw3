@@ -1,0 +1,15 @@
+{
+  "name": "qlora8",
+  "device": "mps",
+  "trainable_params": 5411328,
+  "train_minutes": 4.6509612055665155,
+  "peak_memory_gb": 9.663886848,
+  "examples": 256,
+  "steps": 32,
+  "lr": 0.0002,
+  "rank": 8,
+  "alpha": 16,
+  "variant": "qlora8",
+  "micro_batch": 2,
+  "nf4_layers": 186
+}

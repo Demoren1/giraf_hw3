@@ -1,0 +1,8 @@
+name,trainable_params,train_minutes,peak_memory_gb,dev_accuracy
+base,0,0,,0.40
+three_shot,0,0,,0.50
+attention8,2757120,4.22,10.17,0.73
+lora8,5411328,5.55,10.97,0.74
+lora16,10822656,4.19,11.08,0.73
+qlora8,5411328,4.65,9.66,0.73
+final,5411328,21.03,12.33,0.78
